@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Canyon River White Water Rafting Company</title>
+    <meta name="description" content="This contact us page will allow the customers to get in touch with the company.">
+    <meta name="author" content="Amy Nash">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="White Water Rafting Site Logo" width="200">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contact">
+
+            <h1>Canyon River White Water Rafting Company</h1>
+            <article>
+                <p>1433 Mountain River Road</p>
+                <p>Canyon River, Montana</p>
+                <p>+1 999 999 9999</p>
+                <p>canyonriverwwr@whitewater.com</p>
+            </article>
+        </div>
+        <div class="contact-grid">
+
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1404.4160292089898!2d-111.25175221703202!3d45.25118870660763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1796248081348!5m2!1sen!2sus" width="600" height="300" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <form class="customer">
+                <fieldset>
+                    <div class="form-item form-row">
+                        <label for="fullname">Name:</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+                    <div class="form-item form-row">
+                        <label for="useremail">Email:</label>
+                        <input type="email" id="useremail" name="useremail" required>
+                    </div>
+                    <div class="form-item form-row">
+                        <p>Message Purpose:</p>
+                        <div>
+                            <div>
+                                <input type="radio" id="general-inquiry" name="purpose" value="general-inquiry">
+                                <label for="general-inquiry">General Inquiry</label>
+                            </div>
+                            <div>
+                                <input type="radio" id="reservation-question" name="purpose" value="reservation-question">
+                                <label for="reservation-question">Reservation Question</label>
+                            </div>
+                            <div>
+                                <input type="radio" id="website-suggestion" name="purpose" value="website-suggestion">
+                                <label for="website-suggestion">Website Suggestion</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-item">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Type a message for us here."></textarea>
+                    </div>
+                    <div class="form-item label-wide inline-option">
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                        <label for="subscribe">Please subscribe me to the monthly newsletter.</label>
+                    </div>
+
+                </fieldset>
+                <button type="submit">Get in Touch</button>
+            </form>
+
+        </div>
+        <section class="serve">
+            <h2>We Are Here to Serve You</h2>
+            <figure>
+                <img src="images/employee_joe.jpg" alt="Joe the Lead River Guide.">
+                <figcaption>Joe Henderson | Lead River Guide</figcaption>
+            </figure>
+            <figure>
+                <img src="images/employee_henry.jpg" alt="Henry the Group River Guide Manager.">
+                <figcaption>Henry Richards | Group River Guide Manager</figcaption>
+            </figure>
+            <figure>
+                <img src="images/employee_lacy.jpg" alt="Lacy the Trip Coordinator.">
+                <figcaption>Lacy Summers | Trip Coordinator</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Canyon River White Water Rafting Company | Amy Nash</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook" width="50">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="LinkedIn" width="50">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram" width="50">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
